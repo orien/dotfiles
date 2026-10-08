@@ -117,7 +117,7 @@ cask 'claude-code'
 cask 'codex'
 brew 'gemini-cli'
 
-# Documentation and Diagramming
+# Writing and Diagramming
 brew 'adr-tools'
 brew 'graphviz'
 brew 'imagemagick'
@@ -125,6 +125,7 @@ cask 'imageoptim'
 brew 'ispell'
 brew 'pandoc'
 brew 'plantuml'
+brew 'vale'
 
 # Security and Encryption tools
 cask '1password'
