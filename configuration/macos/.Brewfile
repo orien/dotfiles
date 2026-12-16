@@ -134,15 +134,24 @@ cask 'claude-code'
 cask 'codex'
 brew 'gemini-cli'
 
-# Writing and Diagramming
+# Writing, Diagramming and Media
 brew 'adr-tools'
+brew 'exiv2'
+brew 'ffmpeg'
+brew 'fonttools'
 brew 'graphviz'
 brew 'imagemagick'
 cask 'imageoptim'
 brew 'ispell'
+cask 'mactex-no-gui'
 brew 'pandoc'
 brew 'plantuml'
+brew 'potrace'
+brew 'svgo'
+brew 'tidy-html5'
+brew 'typst'
 brew 'vale'
+brew 'vips'
 
 # Security and Encryption tools
 cask '1password'
