@@ -53,8 +53,11 @@ brew 'lazygit'
 # AWS and Infrastructure
 brew 'aws-vault'
 brew 'awscli'
+
+# Containers
 brew 'dive'
 cask 'docker-desktop'
+brew 'hadolint'
 
 # Web Development
 brew 'caddy'
