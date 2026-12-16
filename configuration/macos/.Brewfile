@@ -37,11 +37,10 @@ brew 'fzf'
 brew 'ripgrep'
 
 # Source code management
-tap 'github/gh'
-brew 'github/gh/gh'
 brew 'forgejo-cli'
 brew 'forgit'
 cask 'fork'
+brew 'gh'
 brew 'gist'
 brew 'git'
 brew 'git-delta'
@@ -159,7 +158,7 @@ cask 'font-meslo-lg-nerd-font'
 
 # Continuous Integration
 brew 'act'
-brew 'buildkite/buildkite/buildkite-cli'
+brew 'buildkite/buildkite/bk@3'
 
 # Productivity and Niceties
 cask 'alfred'
