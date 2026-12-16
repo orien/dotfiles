@@ -159,8 +159,8 @@ brew 'gpg2'
 brew 'openssl'
 
 # Databases
-brew 'mysql-client@8.0'
-brew 'postgresql'
+brew 'memcached'
+brew 'postgresql@19'
 brew 'redis'
 brew 'sqlite'
 
