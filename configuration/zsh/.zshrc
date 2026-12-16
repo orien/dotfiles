@@ -52,7 +52,7 @@ export PATH="$HOME/go/bin:$PATH"
 export PATH="/opt/homebrew/opt/rustup/bin:$PATH"
 
 # User-specific scripts and programs
-export PATH="$HOME/bin:$PATH"
+export PATH="$HOME/bin:$HOME/.local/bin:$PATH"
 
 export PATH="$HOME/pony/bin:$PATH"
 
