@@ -39,13 +39,14 @@ brew 'ripgrep'
 # Source code management
 tap 'github/gh'
 brew 'github/gh/gh'
-brew 'codeberg-cli'
+brew 'forgejo-cli'
 brew 'forgit'
 cask 'fork'
 brew 'gist'
 brew 'git'
 brew 'git-delta'
 brew 'git-filter-repo'
+brew 'jira-cli'
 brew 'jj'
 brew 'jjui'
 brew 'lazygit'
@@ -157,6 +158,7 @@ cask 'font-inconsolata'
 cask 'font-meslo-lg-nerd-font'
 
 # Continuous Integration
+brew 'act'
 brew 'buildkite/buildkite/buildkite-cli'
 
 # Productivity and Niceties
