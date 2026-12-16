@@ -130,6 +130,7 @@ brew 'golangci-lint'
 brew 'govulncheck'
 
 # Agentic AI tools
+brew 'agent-browser'
 cask 'claude-code'
 cask 'codex'
 brew 'gemini-cli'
@@ -155,8 +156,10 @@ brew 'vips'
 
 # Security and Encryption tools
 cask '1password'
+cask '1password-cli'
 brew 'gpg2'
 brew 'openssl'
+cask 'yubico-authenticator'
 
 # Databases
 brew 'memcached'
