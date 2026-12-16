@@ -51,8 +51,17 @@ brew 'jjui'
 brew 'lazygit'
 
 # AWS and Infrastructure
-brew 'aws-vault'
+brew 'aws-sam-cli'
+brew 'aws-sso-util'
+brew 'envato/envato-aws-vault/aws-vault'
 brew 'awscli'
+brew 'jacobbednarz/tap/cf-vault'
+brew 'cloudflared'
+brew 'shopify/shopify/ejson2env'
+brew 'envato/envato-iamy/iamy'
+brew 'hashicorp/tap/packer'
+brew 'datadog-labs/pack/pup'
+cask 'session-manager-plugin'
 
 # Containers
 brew 'dive'
